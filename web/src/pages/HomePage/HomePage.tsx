@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTheater } from "../../contexts/TheaterContext";
-import { useTheme } from "../../contexts/Themecontext";
+import { useTheme } from "../../contexts/ThemeContext";
 import Footer from "../../components/Footer/Footer";
 import TheaterSelector from "../../components/TheaterSelector/TheaterSelector";
 import MovieCarousel from "../../components/MovieCarousel/MovieCarousel";

@@ -1,5 +1,5 @@
 import React from "react";
-import { useTheme } from "../../contexts/Themecontext";
+import { useTheme } from "../../contexts/ThemeContext";
 
 interface ThemeToggleProps {
   size?: number;
@@ -50,7 +50,8 @@ const ThemeToggle: React.FC<ThemeToggleProps> = ({
       <button
         style={buttonStyles}
         onClick={toggleTheme}
-        aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}>
+        aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+      >
         {isDark ? (
           <SunIcon size={size * 0.5} color="#65a30d" />
         ) : (
@@ -71,7 +72,8 @@ const SunIcon = ({ size, color }: { size: number; color: string }) => (
     stroke={color}
     strokeWidth="2"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <circle cx="12" cy="12" r="5" />
     <line x1="12" y1="1" x2="12" y2="3" />
     <line x1="12" y1="21" x2="12" y2="23" />
@@ -93,7 +95,8 @@ const MoonIcon = ({ size, color }: { size: number; color: string }) => (
     stroke={color}
     strokeWidth="2"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
   </svg>
 );

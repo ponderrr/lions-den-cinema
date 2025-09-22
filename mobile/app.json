@@ -1,24 +1,23 @@
 {
   "expo": {
-    "name": "Selu383-SP25-P03-Mobile-g04",
-    "slug": "Selu383-SP25-P03-Mobile-g04",
-
+    "name": "Lions Den Cinema",
+    "slug": "lions-den-cinema-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "myapp",
+    "scheme": "lionsdencinema",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ponderrr.lionsdencinema"
     },
     "android": {
+      "package": "com.ponderrr.lionsdencinema",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      },
-
-      "package": "com.selu383.sp25.p03.g04"
+      }
     },
     "web": {
       "bundler": "metro",
@@ -37,18 +36,7 @@
         }
       ]
     ],
-    "experiments": {
-      "typedRoutes": true
-    },
-    "extra": {
-      "router": {
-        "origin": false
-      },
-
-      "eas": {
-        "projectId": "5662fe7e-41c6-4c7f-9a85-df9f44328522"
-      }
-    },
-    "owner": "vladfiffie"
+    "experiments": { "typedRoutes": true },
+    "extra": { "router": { "origin": false } }
   }
 }

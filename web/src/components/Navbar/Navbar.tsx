@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import TypewriterBanner from "../TypewriterBanner/TypewriterBanner";
 import Cart from "../Cart/Cart";
-import { useTheme } from "../../contexts/Themecontext";
+import { useTheme } from "../../contexts/ThemeContext";
 import { useAuth } from "../../contexts/AuthContext";
 import "./Navbar.css";
 
@@ -119,7 +119,8 @@ const Navbar: React.FC = () => {
         <button
           className="theme-toggle-btn"
           onClick={toggleTheme}
-          aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}>
+          aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+        >
           {isDark ? (
             <span className="theme-icon">☀️</span>
           ) : (
@@ -133,7 +134,8 @@ const Navbar: React.FC = () => {
           <div className="user-menu-container">
             <button
               className="user-button"
-              onClick={() => setShowUserMenu(!showUserMenu)}>
+              onClick={() => setShowUserMenu(!showUserMenu)}
+            >
               <i className="fas fa-user"></i>
               {user?.username}
             </button>
@@ -160,7 +162,8 @@ const Navbar: React.FC = () => {
           className="menu-toggle"
           onClick={toggleMenu}
           aria-label="Toggle menu"
-          aria-expanded={menuOpen}>
+          aria-expanded={menuOpen}
+        >
           {menuOpen ? "✕" : "☰"}
         </button>
       </div>
@@ -183,7 +186,8 @@ const Navbar: React.FC = () => {
               if (theater) {
                 handleTheaterSelect(theater);
               }
-            }}>
+            }}
+          >
             {theaters.map((theater) => (
               <option key={theater.id} value={theater.id}>
                 {theater.name}

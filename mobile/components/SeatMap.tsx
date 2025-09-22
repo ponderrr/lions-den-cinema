@@ -2,7 +2,7 @@ import React from "react";
 import { View, TouchableOpacity, StyleSheet, ScrollView } from "react-native";
 import { ThemedText } from "./ThemedText";
 import { SeatingLayout } from "../types/models/theater";
-import { useTheme } from "../components/ThemeProvider";
+import { useTheme } from "./ThemeProvider";
 
 interface SeatMapProps {
   seatingLayout: SeatingLayout;
